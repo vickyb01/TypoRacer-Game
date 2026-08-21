@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <linearGradient id="trSilverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#D0D7DE" />
+      <stop offset="100%" stop-color="#8C959F" />
+    </linearGradient>
+    <linearGradient id="trBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="50%" stop-color="#0088FF" />
+      <stop offset="100%" stop-color="#0055FF" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="250" cy="250" r="230" fill="#0B0E14" stroke="#161B22" stroke-width="4" />
+
+  <path
+    d="M 230,25 A 225,225 0 1,0 60,370 A 205,205 0 0,1 220,48 L 230,25 Z"
+    fill="url(#trSilverGrad)"
+  />
+  <path
+    d="M 60,370 A 225,225 0 0,0 230,475 A 205,205 0 0,1 78,350 L 60,370 Z"
+    fill="url(#trSilverGrad)"
+  />
+
+  <path
+    d="M 240,25 A 225,225 0 0,1 460,320 A 225,225 0 0,1 230,475 A 205,205 0 0,0 435,310 A 205,205 0 0,0 260,48 L 240,25 Z"
+    fill="url(#trBlueGrad)"
+  />
+  <path
+    d="M 260,48 A 205,205 0 0,1 435,310 A 205,205 0 0,1 230,455 A 190,190 0 0,0 415,300 A 190,190 0 0,0 275,65 L 260,48 Z"
+    fill="url(#trBlueGrad)"
+    opacity="0.85"
+  />
+
+  <g fill="url(#trSilverGrad)">
+    <path d="M 140,190 L 270,190 L 270,340 L 225,340 L 225,230 L 140,230 Z" />
+    <path d="M 255,190 L 335,190 C 375,190 395,212 395,242 C 395,272 370,292 330,292 L 310,292 L 375,340 L 320,340 L 265,292 L 255,292 Z M 295,225 L 295,260 L 330,260 C 348,260 358,252 358,242 C 358,232 348,225 330,225 Z" />
+  </g>
+</svg>
