@@ -354,6 +354,10 @@ export default defineConfig(({ mode }): UserConfig => {
         ignored: [/.*\/packages\/contracts\/dist\/(?!configs).*/],
       },
     },
+    preview: {
+      port: env["PORT"] ? parseInt(env["PORT"], 10) : 3000,
+      host: "0.0.0.0",
+    },
     resolve: {
       alias: isDevelopment
         ? []
