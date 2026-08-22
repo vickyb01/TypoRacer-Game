@@ -33,7 +33,7 @@
     "storybook": "turbo run storybook --force",
     "start": "turbo run start",
     "start-be": "turbo run start --filter @monkeytype/backend",
-    "start-fe": "turbo run start --filter @monkeytype/frontend",
+    "start-fe": "cd frontend && npm run start",
     "docker": "cd backend && npm run docker",
     "audit-fe": "cd frontend && npm run audit",
     "preview-fe": "monkeytype-release --preview-fe",
